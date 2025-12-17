@@ -1,0 +1,21 @@
+{
+    "timestamp": "20251206_013357",
+    "run_id": "run_20251206_013357",
+    "baseline_r2": 0.363,
+    "baseline_model": "V3.1 (LGB+XGB blend)",
+    "total_models_tested": 61,
+    "best_model_name": "ExponentialSmoothing",
+    "best_model_type": "Econometric",
+    "best_r2_oof": 0.2036875121342067,
+    "best_r2_std": 0.0,
+    "improvement_vs_baseline": -0.1593124878657933,
+    "improvement_percentage": -43.88773770407529,
+    "submission_stats": {
+        "mean": 42.404629289054704,
+        "median": 38.0,
+        "std": 23.841054132065715,
+        "min": 3,
+        "max": 226,
+        "count": 38062
+    }
+}

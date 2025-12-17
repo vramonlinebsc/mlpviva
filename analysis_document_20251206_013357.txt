@@ -1,0 +1,78 @@
+
+===============================================================================
+PROJECT OVERDRIVE - FINAL ANALYSIS DOCUMENT
+Run ID: run_20251206_013357
+Timestamp: 20251206_013357
+===============================================================================
+
+1. BASELINE METRICS
+   - Previous Best Score: R² = 0.363
+   - Architecture: LightGBM + XGBoost Blend (V3.1)
+   - Features: Target Encoding + Rolling Means (30/60/90 days)
+
+2. COMPREHENSIVE TESTING
+   - ML Models Tested: 25
+   - Hyperparameter Variants: 30
+   - Econometric Models: 6
+   - TOTAL: 61 models
+
+3. TOP 10 MODELS
+
+   1. ExponentialSmoothing (Econometric)
+      R² = 0.20369 (±0.00000)
+
+   2. SVR (ML)
+      R² = 0.03528 (±0.02830)
+
+   3. SVR (ML)
+      R² = 0.03410 (±0.02340)
+
+   4. GradientBoosting (ML)
+      R² = 0.03027 (±0.01389)
+
+   5. GradientBoosting (ML)
+      R² = 0.02699 (±0.01721)
+
+   6. Ridge (ML)
+      R² = 0.01639 (±0.02713)
+
+   7. Ridge (ML)
+      R² = 0.01637 (±0.02711)
+
+   8. Ridge (ML)
+      R² = 0.01637 (±0.02711)
+
+   9. Ridge (ML)
+      R² = 0.01637 (±0.02711)
+
+   10. Lasso (ML)
+      R² = 0.01618 (±0.02474)
+
+
+4. STATISTICAL INSIGHTS
+   - Target Skewness: 2.6028991555076977
+   - Target Kurtosis: 37.345084124294864
+   - Coefficient of Variation: 0.7890
+   - Time-Series Stationarity: No
+   - Autocorrelation (Lag 1): 0.8331
+
+5. FINAL SUBMISSION
+   - Ensemble: LightGBM (50%) + XGBoost (50%)
+   - Predictions:
+     * Mean: 42.40
+     * Median: 38.00
+     * Range: [3, 226]
+
+6. PERFORMANCE SUMMARY
+   - Best OOF R²: 0.20369
+   - Improvement vs Baseline: -0.15931 (-43.89%)
+
+7. MODELS TESTED
+   - Linear: Ridge (4), Lasso (4), ElasticNet (6)
+   - Trees: RandomForest (2), GradientBoosting (2)
+   - Distance: KNN (3), SVR (2)
+   - Neural: MLP (2)
+   - Boosting: LightGBM (15 grids), XGBoost (15 grids)
+   - Econometric: ARIMA (4), ExponentialSmoothing (1), Naive (1)
+
+===============================================================================

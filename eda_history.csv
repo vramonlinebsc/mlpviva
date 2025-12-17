@@ -1,0 +1,7 @@
+timestamp,run_id,filename,shape,columns,memory_usage_mb
+20251206_013357,run_20251206_013357,cinePOS_booking,"(1641966, 4)","['cine_theater_id', 'show_datetime', 'booking_datetime', 'tickets_sold']",360.15731048583984
+20251206_013357,run_20251206_013357,booknow_booking,"(68336, 4)","['book_theater_id', 'show_datetime', 'booking_datetime', 'tickets_booked']",14.793781280517578
+20251206_013357,run_20251206_013357,movie_theater_relation,"(150, 2)","['book_theater_id', 'cine_theater_id']",0.019723892211914062
+20251206_013357,run_20251206_013357,booknow_visits,"(214046, 3)","['book_theater_id', 'show_date', 'audience_count']",28.986610412597656
+20251206_013357,run_20251206_013357,sample_submission,"(38062, 2)","['ID', 'audience_count']",3.1218185424804688
+20251206_013357,run_20251206_013357,booknow_theaters,"(829, 5)","['book_theater_id', 'theater_type', 'theater_area', 'latitude', 'longitude']",0.1491851806640625

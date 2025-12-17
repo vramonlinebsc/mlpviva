@@ -1,0 +1,3 @@
+timestamp,run_id,analysis,adf_statistic,adf_pvalue,is_stationary,num_lags,num_observations,acf_lag1,acf_lag7,pacf_lag1,pacf_lag7
+20251206_013357,run_20251206_013357,time_series_stationarity,-1.3414748097865452,0.6099905295469447,False,14.0,409.0,,,,
+20251206_013357,run_20251206_013357,autocorrelation,,,,,,0.8331174338568453,0.8613122874725141,0.8350869786177364,0.15288306509831553
